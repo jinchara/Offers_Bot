@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T14:52:59",
-  "as_of": "2026-12-05",
+  "generated_at": "2026-12-06T14:51:57",
+  "as_of": "2026-12-06",
   "snapshot": {
     "live": 474,
-    "upcoming": 2,
-    "ended": 406,
+    "upcoming": 1,
+    "ended": 407,
     "live_merchant_offers": 428,
     "live_bank_product_offers": 46,
     "avg_cashback": 16.5,
@@ -12,8 +12,8 @@
     "max_cashback": 50,
     "offers_with_cashback": 66,
     "unlimited_cap_share": 1.2,
-    "avg_cap_amount": 1977,
-    "median_cap_amount": 75
+    "avg_cap_amount": 1848,
+    "median_cap_amount": 100
   },
   "categories": {
     "rows": [
@@ -79,13 +79,13 @@
       },
       {
         "category": "დასვენება",
-        "live_offers": 28,
-        "share": 6.5,
-        "avg_cashback": 19.0,
+        "live_offers": 27,
+        "share": 6.3,
+        "avg_cashback": 19.2,
         "max_cashback": 30,
-        "distinct_brands": 26,
-        "offers_with_rate": 20,
-        "rate_coverage": 71
+        "distinct_brands": 25,
+        "offers_with_rate": 19,
+        "rate_coverage": 70
       },
       {
         "category": "მოგზაურობა",
@@ -168,6 +168,16 @@
         "rate_coverage": 25
       },
       {
+        "category": "ტექნიკა",
+        "live_offers": 5,
+        "share": 1.2,
+        "avg_cashback": 20.0,
+        "max_cashback": 20,
+        "distinct_brands": 5,
+        "offers_with_rate": 1,
+        "rate_coverage": 20
+      },
+      {
         "category": "საბავშვო",
         "live_offers": 5,
         "share": 1.2,
@@ -176,16 +186,6 @@
         "distinct_brands": 5,
         "offers_with_rate": 1,
         "rate_coverage": 20
-      },
-      {
-        "category": "ტექნიკა",
-        "live_offers": 4,
-        "share": 0.9,
-        "avg_cashback": null,
-        "max_cashback": null,
-        "distinct_brands": 4,
-        "offers_with_rate": 0,
-        "rate_coverage": 0
       },
       {
         "category": "სურსათი",
@@ -362,12 +362,12 @@
   },
   "last_7_days": {
     "window_days": 7,
-    "since": "2026-11-28",
-    "launched": 24,
-    "ended": 39,
-    "net_change": -15,
-    "offers_running_in_window": 512,
-    "avg_cashback_in_window": 20.3,
+    "since": "2026-11-29",
+    "launched": 23,
+    "ended": 40,
+    "net_change": -17,
+    "offers_running_in_window": 510,
+    "avg_cashback_in_window": 20.2,
     "top_categories": [
       {
         "label": "ტანსაცმელი",
@@ -393,10 +393,10 @@
   },
   "last_30_days": {
     "window_days": 30,
-    "since": "2026-11-05",
-    "launched": 153,
-    "ended": 148,
-    "net_change": 5,
+    "since": "2026-11-06",
+    "launched": 151,
+    "ended": 151,
+    "net_change": 0,
     "offers_running_in_window": 621,
     "avg_cashback_in_window": 24.1,
     "top_categories": [
@@ -445,20 +445,20 @@
   "pipeline": {
     "ending_within_7_days": [
       {
-        "brand": "ინდიგო",
-        "title": "Hotel Indigo Batumi Old Town",
-        "category": "დასვენება",
-        "cashback_percent": 15,
-        "url": "https://tbcbank.ge/ka/offers/all-offers/hotel-indigo-batumi-old-town",
-        "days_left": 0
-      },
-      {
         "brand": "Xtreme",
         "title": "ისარგებლე შეთავაზებით Xtreme- ში და დაიბრუნე 30%",
         "category": "გართობა",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/xtreme-qeshbeqi",
-        "days_left": 1
+        "days_left": 0
+      },
+      {
+        "brand": "iPlus",
+        "title": "iPlus",
+        "category": "ტექნიკა",
+        "cashback_percent": 20,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/iplus",
+        "days_left": 0
       },
       {
         "brand": "კარფური",
@@ -466,7 +466,7 @@
         "category": "შოპინგი",
         "cashback_percent": 20,
         "url": "https://tbcbank.ge/ka/offers/all-offers/carrefour-sashobao-sopeli-shetavazeba",
-        "days_left": 1
+        "days_left": 0
       },
       {
         "brand": "Visa",
@@ -474,7 +474,7 @@
         "category": "შოპინგი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/superstore-supertoys-fasdakleba",
-        "days_left": 1
+        "days_left": 0
       },
       {
         "brand": "Rooms",
@@ -482,7 +482,7 @@
         "category": "დასვენება",
         "cashback_percent": null,
         "url": "https://tbcbank.ge/ka/offers/all-offers/rooms-kazbegi-shetavazeba",
-        "days_left": 5
+        "days_left": 4
       },
       {
         "brand": "ახალი ოპტიკა",
@@ -490,25 +490,17 @@
         "category": "აქსესუარები",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/akhali-optika-qeshbeqi",
-        "days_left": 7
+        "days_left": 6
       }
     ],
     "starting_soon": [
-      {
-        "brand": "iPlus",
-        "title": "iPlus",
-        "category": "ტექნიკა",
-        "cashback_percent": 20,
-        "url": "https://tbcbank.ge/ka/offers/all-offers/iplus",
-        "days_until_start": 1
-      },
       {
         "brand": "ლოპოტა",
         "title": "ლოპოტა სპა რეზორტი - საშობაო სოფლის გახსნა",
         "category": "დასვენება",
         "cashback_percent": 20,
         "url": "https://tbcbank.ge/ka/offers/all-offers/lopota-spa-rezorti-sashobao-soplis-gakhsna",
-        "days_until_start": 7
+        "days_until_start": 6
       }
     ]
   },
@@ -533,7 +525,7 @@
     },
     {
       "label": "discount",
-      "value": 57
+      "value": 56
     },
     {
       "label": "installment",
@@ -541,14 +533,14 @@
     },
     {
       "label": "cashback",
-      "value": 16
+      "value": 17
     }
   ],
   "data_quality": {
     "total_offers": 882,
     "by_source": {
-      "api": 723,
       "brand": 55,
+      "api": 723,
       "keywords": 44,
       "fallback": 60
     },
@@ -697,13 +689,13 @@
       },
       {
         "brand": "ერთგული საკრედიტო ბარათი",
-        "title": "განსაკუთრებული შეთავაზება",
-        "slug": "ertguli-barati-shetavazeba"
+        "title": "Cyber Monday - ერთგულთან ერთად",
+        "slug": "cyber-monday-ertgultan-ertad"
       },
       {
         "brand": "ერთგული საკრედიტო ბარათი",
-        "title": "Cyber Monday - ერთგულთან ერთად",
-        "slug": "cyber-monday-ertgultan-ertad"
+        "title": "განსაკუთრებული შეთავაზება",
+        "slug": "ertguli-barati-shetavazeba"
       },
       {
         "brand": "ველქინი",
