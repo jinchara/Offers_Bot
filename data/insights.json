@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-17T12:03:46",
-  "as_of": "2026-12-17",
+  "generated_at": "2026-12-18T11:45:26",
+  "as_of": "2026-12-18",
   "snapshot": {
-    "live": 502,
-    "upcoming": 28,
-    "ended": 432,
-    "live_merchant_offers": 453,
-    "live_bank_product_offers": 49,
-    "avg_cashback": 17.6,
+    "live": 507,
+    "upcoming": 29,
+    "ended": 433,
+    "live_merchant_offers": 457,
+    "live_bank_product_offers": 50,
+    "avg_cashback": 17.9,
     "median_cashback": 15.0,
     "max_cashback": 50,
-    "offers_with_cashback": 82,
-    "unlimited_cap_share": 1.3,
-    "avg_cap_amount": 1472,
+    "offers_with_cashback": 84,
+    "unlimited_cap_share": 1.5,
+    "avg_cap_amount": 1364,
     "median_cap_amount": 150
   },
   "categories": {
     "rows": [
       {
         "category": "ტანსაცმელი",
-        "live_offers": 106,
+        "live_offers": 107,
         "share": 23.4,
         "avg_cashback": 30.0,
         "max_cashback": 30,
         "distinct_brands": 98,
-        "offers_with_rate": 5,
-        "rate_coverage": 5
+        "offers_with_rate": 6,
+        "rate_coverage": 6
       },
       {
         "category": "ონლაინ პარტნიორები",
         "live_offers": 42,
-        "share": 9.3,
+        "share": 9.2,
         "avg_cashback": null,
         "max_cashback": null,
         "distinct_brands": 42,
@@ -40,7 +40,7 @@
       {
         "category": "კაფე და რესტორანი",
         "live_offers": 38,
-        "share": 8.4,
+        "share": 8.3,
         "avg_cashback": 20.0,
         "max_cashback": 30,
         "distinct_brands": 36,
@@ -48,9 +48,19 @@
         "rate_coverage": 21
       },
       {
+        "category": "სახლი",
+        "live_offers": 33,
+        "share": 7.2,
+        "avg_cashback": 17.1,
+        "max_cashback": 30,
+        "distinct_brands": 31,
+        "offers_with_rate": 7,
+        "rate_coverage": 21
+      },
+      {
         "category": "ავტო",
         "live_offers": 33,
-        "share": 7.3,
+        "share": 7.2,
         "avg_cashback": 15.0,
         "max_cashback": 20,
         "distinct_brands": 24,
@@ -68,19 +78,9 @@
         "rate_coverage": 6
       },
       {
-        "category": "სახლი",
-        "live_offers": 31,
-        "share": 6.8,
-        "avg_cashback": 14.0,
-        "max_cashback": 15,
-        "distinct_brands": 29,
-        "offers_with_rate": 5,
-        "rate_coverage": 16
-      },
-      {
         "category": "დასვენება",
         "live_offers": 28,
-        "share": 6.2,
+        "share": 6.1,
         "avg_cashback": 19.8,
         "max_cashback": 30,
         "distinct_brands": 27,
@@ -90,7 +90,7 @@
       {
         "category": "ჯანმრთელობა და სილამაზე",
         "live_offers": 28,
-        "share": 6.2,
+        "share": 6.1,
         "avg_cashback": 19.2,
         "max_cashback": 30,
         "distinct_brands": 25,
@@ -100,7 +100,7 @@
       {
         "category": "მოგზაურობა",
         "live_offers": 27,
-        "share": 6.0,
+        "share": 5.9,
         "avg_cashback": 25.0,
         "max_cashback": 30,
         "distinct_brands": 27,
@@ -120,7 +120,7 @@
       {
         "category": "პარფიუმერია",
         "live_offers": 13,
-        "share": 2.9,
+        "share": 2.8,
         "avg_cashback": null,
         "max_cashback": null,
         "distinct_brands": 13,
@@ -130,12 +130,12 @@
       {
         "category": "სხვა",
         "live_offers": 13,
-        "share": 2.9,
-        "avg_cashback": 25.0,
+        "share": 2.8,
+        "avg_cashback": 26.2,
         "max_cashback": 40,
         "distinct_brands": 11,
-        "offers_with_rate": 5,
-        "rate_coverage": 38
+        "offers_with_rate": 4,
+        "rate_coverage": 31
       },
       {
         "category": "შოპინგი",
@@ -178,6 +178,16 @@
         "rate_coverage": 0
       },
       {
+        "category": "სურსათი",
+        "live_offers": 5,
+        "share": 1.1,
+        "avg_cashback": 17.5,
+        "max_cashback": 30,
+        "distinct_brands": 4,
+        "offers_with_rate": 2,
+        "rate_coverage": 40
+      },
+      {
         "category": "საბავშვო",
         "live_offers": 5,
         "share": 1.1,
@@ -186,16 +196,6 @@
         "distinct_brands": 5,
         "offers_with_rate": 1,
         "rate_coverage": 20
-      },
-      {
-        "category": "სურსათი",
-        "live_offers": 4,
-        "share": 0.9,
-        "avg_cashback": 17.5,
-        "max_cashback": 30,
-        "distinct_brands": 4,
-        "offers_with_rate": 2,
-        "rate_coverage": 50
       },
       {
         "category": "ყვავილები",
@@ -224,11 +224,11 @@
     ]
   },
   "merchants": {
-    "distinct_brands": 602,
+    "distinct_brands": 603,
     "top_partners": [
       {
         "brand": "თიბისი",
-        "offers": 46
+        "offers": 47
       },
       {
         "brand": "განაწილება",
@@ -268,17 +268,17 @@
       }
     ],
     "top10_share": 16.8,
-    "repeat_partner_count": 141,
-    "repeat_partner_share": 23.4,
-    "one_off_partners": 461
+    "repeat_partner_count": 143,
+    "repeat_partner_share": 23.7,
+    "one_off_partners": 460
   },
   "campaigns": {
-    "dated_campaigns": 403,
+    "dated_campaigns": 409,
     "evergreen_offers": 341,
-    "avg_duration_days": 30.9,
+    "avg_duration_days": 34.5,
     "median_duration_days": 2,
-    "flash_campaigns": 255,
-    "flash_share": 63.3,
+    "flash_campaigns": 260,
+    "flash_share": 63.6,
     "launches_by_weekday": [
       {
         "label": "ორშ",
@@ -298,11 +298,11 @@
       },
       {
         "label": "პარ",
-        "value": 112
+        "value": 113
       },
       {
         "label": "შაბ",
-        "value": 87
+        "value": 92
       },
       {
         "label": "კვი",
@@ -356,22 +356,22 @@
       },
       {
         "label": "2026-12",
-        "value": 66
+        "value": 72
       }
     ]
   },
   "last_7_days": {
     "window_days": 7,
-    "since": "2026-12-10",
-    "launched": 42,
-    "ended": 22,
-    "net_change": 20,
-    "offers_running_in_window": 523,
-    "avg_cashback_in_window": 21.1,
+    "since": "2026-12-11",
+    "launched": 44,
+    "ended": 21,
+    "net_change": 23,
+    "offers_running_in_window": 528,
+    "avg_cashback_in_window": 21.2,
     "top_categories": [
       {
         "label": "ტანსაცმელი",
-        "value": 106
+        "value": 107
       },
       {
         "label": "მოგზაურობა",
@@ -393,16 +393,16 @@
   },
   "last_30_days": {
     "window_days": 30,
-    "since": "2026-11-17",
-    "launched": 164,
+    "since": "2026-11-18",
+    "launched": 167,
     "ended": 145,
-    "net_change": 19,
-    "offers_running_in_window": 646,
-    "avg_cashback_in_window": 23.8,
+    "net_change": 22,
+    "offers_running_in_window": 652,
+    "avg_cashback_in_window": 23.9,
     "top_categories": [
       {
         "label": "ტანსაცმელი",
-        "value": 124
+        "value": 125
       },
       {
         "label": "ჯანმრთელობა და სილამაზე",
@@ -445,28 +445,12 @@
   "pipeline": {
     "ending_within_7_days": [
       {
-        "brand": "ნოვა",
-        "title": "Nova",
-        "category": "სხვა",
-        "cashback_percent": 20,
-        "url": "https://tbcbank.ge/ka/offers/all-offers/nova-shetavazeba",
-        "days_left": 0
-      },
-      {
         "brand": "Under Armour",
         "title": "Under Armour",
         "category": "ტანსაცმელი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/under-armour-saaxaltslo-shetavazeba",
-        "days_left": 2
-      },
-      {
-        "brand": "ადიდასი",
-        "title": "Adidas",
-        "category": "ტანსაცმელი",
-        "cashback_percent": 30,
-        "url": "https://tbcbank.ge/ka/offers/all-offers/adidas-saaxaltslo-shetavazeba",
-        "days_left": 2
+        "days_left": 1
       },
       {
         "brand": "პუმა",
@@ -474,7 +458,7 @@
         "category": "ტანსაცმელი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/puma-saaxaltslo-shetavazeba",
-        "days_left": 2
+        "days_left": 1
       },
       {
         "brand": "ნაიკი",
@@ -482,7 +466,7 @@
         "category": "ტანსაცმელი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/nike-saakhaltslo-shetavazeba",
-        "days_left": 2
+        "days_left": 1
       },
       {
         "brand": "ჯორდანო",
@@ -490,7 +474,15 @@
         "category": "ტანსაცმელი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/giordano-saakhaltslo-shetavazeba",
-        "days_left": 2
+        "days_left": 1
+      },
+      {
+        "brand": "ადიდასი",
+        "title": "Adidas",
+        "category": "ტანსაცმელი",
+        "cashback_percent": 30,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/adidas-saaxaltslo-shetavazeba",
+        "days_left": 1
       },
       {
         "brand": "La Brioche",
@@ -498,7 +490,7 @@
         "category": "კაფე და რესტორანი",
         "cashback_percent": 15,
         "url": "https://tbcbank.ge/ka/offers/all-offers/batumi-piazza-shetavazeba",
-        "days_left": 3
+        "days_left": 2
       },
       {
         "brand": "წრე",
@@ -506,25 +498,15 @@
         "category": "კაფე და რესტორანი",
         "cashback_percent": 20,
         "url": "https://tbcbank.ge/ka/offers/all-offers/tsre-fasdakleba",
-        "days_left": 3
+        "days_left": 2
       },
-      {
-        "brand": "Holiday Inn Telavi",
-        "title": "Holiday Inn Telavi",
-        "category": "დასვენება",
-        "cashback_percent": null,
-        "url": "https://tbcbank.ge/ka/offers/all-offers/holiday-inn-telavi-shetavazeba",
-        "days_left": 7
-      }
-    ],
-    "starting_soon": [
       {
         "brand": "სიბელი",
         "title": "სიბელი",
         "category": "სახლი",
         "cashback_percent": 20,
         "url": "https://tbcbank.ge/ka/offers/all-offers/sibel-qeshbeqi",
-        "days_until_start": 1
+        "days_left": 2
       },
       {
         "brand": "კაბა ",
@@ -532,7 +514,7 @@
         "category": "ტანსაცმელი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/kaba-shetavazeba",
-        "days_until_start": 1
+        "days_left": 2
       },
       {
         "brand": "ბერგჰოფი",
@@ -540,7 +522,7 @@
         "category": "სახლი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/berghoff-saaxaltslo-shetavazeba",
-        "days_until_start": 1
+        "days_left": 2
       },
       {
         "brand": "აგროჰაბი",
@@ -548,6 +530,88 @@
         "category": "სურსათი",
         "cashback_percent": null,
         "url": "https://tbcbank.ge/ka/offers/all-offers/agrohub",
+        "days_left": 4
+      },
+      {
+        "brand": "Holiday Inn Telavi",
+        "title": "Holiday Inn Telavi",
+        "category": "დასვენება",
+        "cashback_percent": null,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/holiday-inn-telavi-shetavazeba",
+        "days_left": 6
+      },
+      {
+        "brand": "Residence Kazbegi",
+        "title": "Residence Kazbegi 1+1",
+        "category": "დასვენება",
+        "cashback_percent": null,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/residence-kazbegi-shetavazeba",
+        "days_left": 7
+      },
+      {
+        "brand": "სასტუმრო ბილტმორ თბილისი",
+        "title": "სასტუმრო ბილტმორ თბილისი",
+        "category": "დასვენება",
+        "cashback_percent": 20,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/biltmore-fasdakleba",
+        "days_left": 7
+      },
+      {
+        "brand": "Borjomi Likani Resort",
+        "title": "Borjomi Likani Resort",
+        "category": "დასვენება",
+        "cashback_percent": 25,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/borjomi-likani-resort-fasdakleba",
+        "days_left": 7
+      },
+      {
+        "brand": "Lens Hotel",
+        "title": "Lens Hotel",
+        "category": "დასვენება",
+        "cashback_percent": 20,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/lens-hotel-fasdakleba",
+        "days_left": 7
+      },
+      {
+        "brand": "Memoir Kazbegi",
+        "title": "Memoir Hotel",
+        "category": "დასვენება",
+        "cashback_percent": 20,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/memoir-hotel-fasdakleba",
+        "days_left": 7
+      },
+      {
+        "brand": "New Jai Son",
+        "title": "New Jai Son",
+        "category": "დასვენება",
+        "cashback_percent": 30,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/new-jai-son-fasdakleba",
+        "days_left": 7
+      },
+      {
+        "brand": "ინვესტიციები",
+        "title": "ივაჭრე მთელი წელი საკომისიოს გარეშე",
+        "category": "სხვა",
+        "cashback_percent": null,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/sakomisios-gareshe-vachroba",
+        "days_left": 7
+      },
+      {
+        "brand": "თიბისი",
+        "title": "შეიძინე კრიპტო პირველად და მიიღე $5-ის Tether Gold (XAUT) საჩუქრად",
+        "category": "სხვა",
+        "cashback_percent": null,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/sheidzine-kripto-pirvelad",
+        "days_left": 7
+      }
+    ],
+    "starting_soon": [
+      {
+        "brand": "ისი პარი",
+        "title": "ICI Paris",
+        "category": "პარფიუმერია",
+        "cashback_percent": 30,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/ici-paris",
         "days_until_start": 1
       },
       {
@@ -556,7 +620,7 @@
         "category": "სახლი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/jysk-ertguli-qeshbeqi",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "ზუმერი",
@@ -564,7 +628,7 @@
         "category": "ტექნიკა",
         "cashback_percent": 20,
         "url": "https://tbcbank.ge/ka/offers/all-offers/zumeri-ertguli-qeshbeqi",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "თიბისი",
@@ -572,7 +636,7 @@
         "category": "საბავშვო",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/biblusi-pepela-carters-xs-toys-qeshbeqi",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "ვიშლისტი",
@@ -580,7 +644,7 @@
         "category": "შოპინგი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/wishlist-qeshbeqi",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "ICR Home",
@@ -588,7 +652,7 @@
         "category": "სახლი",
         "cashback_percent": 25,
         "url": "https://tbcbank.ge/ka/offers/all-offers/icrhome-qeshbeqi",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "მისთორი",
@@ -596,7 +660,7 @@
         "category": "სახლი",
         "cashback_percent": 20,
         "url": "https://tbcbank.ge/ka/offers/all-offers/mstore-saaxaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "თიბისი",
@@ -604,7 +668,7 @@
         "category": "საბავშვო",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/biblusi-xs-toys-pepela-kartersi-saaxaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "სულაკაურის გამომცემლობა",
@@ -612,7 +676,7 @@
         "category": "სხვა",
         "cashback_percent": 40,
         "url": "https://tbcbank.ge/ka/offers/all-offers/sulakauri-saakhaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "არომატეკა",
@@ -620,7 +684,7 @@
         "category": "ჯანმრთელობა და სილამაზე",
         "cashback_percent": 25,
         "url": "https://tbcbank.ge/ka/offers/all-offers/aromateque-saaxaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "ვულე-ვუ",
@@ -628,7 +692,7 @@
         "category": "ჯანმრთელობა და სილამაზე",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/voulez-vous-saaxaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "Jo Malone London",
@@ -636,7 +700,7 @@
         "category": "ჯანმრთელობა და სილამაზე",
         "cashback_percent": 25,
         "url": "https://tbcbank.ge/ka/offers/all-offers/jo-malone-saaxaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "MAC",
@@ -644,7 +708,7 @@
         "category": "ჯანმრთელობა და სილამაზე",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/mac-saaxaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "ელიტი",
@@ -652,7 +716,31 @@
         "category": "ტექნიკა",
         "cashback_percent": 20,
         "url": "https://tbcbank.ge/ka/offers/all-offers/elite-saaxaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
+      },
+      {
+        "brand": "Artinscent",
+        "title": "Artinscent ",
+        "category": "პარფიუმერია",
+        "cashback_percent": 25,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/artinscent",
+        "days_until_start": 1
+      },
+      {
+        "brand": "ლუტეცია",
+        "title": "Lutecia",
+        "category": "პარფიუმერია",
+        "cashback_percent": 30,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/lutecia-shetavazeba",
+        "days_until_start": 1
+      },
+      {
+        "brand": "აიტექნიკსი",
+        "title": "Itechnics",
+        "category": "ტექნიკა",
+        "cashback_percent": 20,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/itechnics-saakhaltslo-shetavazeba",
+        "days_until_start": 1
       },
       {
         "brand": "იოიოსო",
@@ -660,7 +748,7 @@
         "category": "შოპინგი",
         "cashback_percent": 40,
         "url": "https://tbcbank.ge/ka/offers/all-offers/yoyoso-saakhaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "კავეა.ჯი",
@@ -668,7 +756,15 @@
         "category": "სხვა",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/cavea-saakhaltslo-shetavazeba",
-        "days_until_start": 2
+        "days_until_start": 1
+      },
+      {
+        "brand": "They Said Books",
+        "title": "Mini Book Fair",
+        "category": "სხვა",
+        "cashback_percent": null,
+        "url": "https://tbcbank.ge/ka/offers/all-offers/mini-book-fair-shetavazeba",
+        "days_until_start": 1
       },
       {
         "brand": "ფელინო მილანო",
@@ -676,7 +772,7 @@
         "category": "შოპინგი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/felino-milano",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "brand": "დელფოსი",
@@ -684,7 +780,7 @@
         "category": "აქსესუარები",
         "cashback_percent": 40,
         "url": "https://tbcbank.ge/ka/offers/all-offers/delfos-qeshbeqi",
-        "days_until_start": 3
+        "days_until_start": 2
       },
       {
         "brand": "Dyson",
@@ -692,7 +788,7 @@
         "category": "შოპინგი",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/dyson",
-        "days_until_start": 3
+        "days_until_start": 2
       },
       {
         "brand": "JBL",
@@ -700,7 +796,7 @@
         "category": "ტექნიკა",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/jbl",
-        "days_until_start": 3
+        "days_until_start": 2
       },
       {
         "brand": "Shark | Ninja ",
@@ -708,26 +804,18 @@
         "category": "ტექნიკა",
         "cashback_percent": 30,
         "url": "https://tbcbank.ge/ka/offers/all-offers/shark-ninja",
-        "days_until_start": 3
-      },
-      {
-        "brand": "Boygar's",
-        "title": "Boygars",
-        "category": "ტანსაცმელი",
-        "cashback_percent": 30,
-        "url": "https://tbcbank.ge/ka/offers/all-offers/boygars-saakhaltslo-shetavazeba",
-        "days_until_start": 3
+        "days_until_start": 2
       }
     ]
   },
   "channels": [
     {
       "label": "instore",
-      "value": 418
+      "value": 423
     },
     {
       "label": "online",
-      "value": 34
+      "value": 33
     },
     {
       "label": "both",
@@ -737,7 +825,7 @@
   "offer_types": [
     {
       "label": "other",
-      "value": 343
+      "value": 344
     },
     {
       "label": "discount",
@@ -745,7 +833,7 @@
     },
     {
       "label": "cashback",
-      "value": 27
+      "value": 30
     },
     {
       "label": "installment",
@@ -753,19 +841,19 @@
     }
   ],
   "data_quality": {
-    "total_offers": 962,
+    "total_offers": 969,
     "by_source": {
-      "api": 787,
-      "fallback": 71,
+      "api": 791,
+      "fallback": 74,
       "brand": 58,
       "keywords": 46
     },
     "by_confidence": {
-      "high": 858,
-      "low": 71,
+      "high": 862,
+      "low": 74,
       "medium": 33
     },
-    "categorised_share": 92.6,
+    "categorised_share": 92.4,
     "missing_end_date": 341,
     "unresolved_sample": [
       {
@@ -790,8 +878,18 @@
       },
       {
         "brand": "TBC Concept",
+        "title": "ახალი წლის შეთავაზებები",
+        "slug": "akhali-tslis-shetavazebebi"
+      },
+      {
+        "brand": "TBC Concept",
         "title": "თიბისი კონცეპტი - შავი პარასკევი",
         "slug": "tbc-concept-black-friday"
+      },
+      {
+        "brand": "They Said Books",
+        "title": "Mini Book Fair",
+        "slug": "mini-book-fair-shetavazeba"
       },
       {
         "brand": "Unlimited Summit 2026",
@@ -890,13 +988,13 @@
       },
       {
         "brand": "განაწილება",
-        "title": "6 თვიანი უპროცენტო განაწილება",
-        "slug": "6-tviani-uprotsento-ganatsileba-shetavazeba"
+        "title": "🎒 გადაანაწილე სასკოლო ფორმის საფასური 4 თვეზე, გაძვირების გარეშე",
+        "slug": "saskolo-forma-ganatsileba"
       },
       {
         "brand": "განაწილება",
-        "title": "🎒 გადაანაწილე სასკოლო ფორმის საფასური 4 თვეზე, გაძვირების გარეშე",
-        "slug": "saskolo-forma-ganatsileba"
+        "title": "6 თვიანი უპროცენტო განაწილება",
+        "slug": "6-tviani-uprotsento-ganatsileba-shetavazeba"
       },
       {
         "brand": "განაწილება",
@@ -945,6 +1043,11 @@
       },
       {
         "brand": "თიბისი",
+        "title": "შეიძინე კრიპტო პირველად და მიიღე $5-ის Tether Gold (XAUT) საჩუქრად",
+        "slug": "sheidzine-kripto-pirvelad"
+      },
+      {
+        "brand": "თიბისი",
         "title": "თიბისის და 8000 მოსავლის ერთობლივი შეთავაზება ემიგრანტებისთვის",
         "slug": "8000-mosavali-shetavazeba"
       },
@@ -952,21 +1055,6 @@
         "brand": "თიბისი",
         "title": "თიბისის და SABA Reader-ის შეთავაზება ემიგრანტებისთვის",
         "slug": "saba-reader-shetavazeba"
-      },
-      {
-        "brand": "თიბისი",
-        "title": "მოიწვიე ემიგრანტი მეგობარი მობაილბანკში და მიიღე 50 ლარი საჩუქრად",
-        "slug": "moitsvie-emigranti-megobari"
-      },
-      {
-        "brand": "თიბისი",
-        "title": "დაზოგე იპოთეკაზე და არა სახლზე",
-        "slug": "dazoge-ipotekaze"
-      },
-      {
-        "brand": "თიბისი",
-        "title": "გადმორიცხე თანხა საბერძნეთიდან თიბისის საკუთარ ანგარიშზე უფასოდ ",
-        "slug": "gadmoritskhe-tankha-saberdznetidan"
       }
     ]
   }
