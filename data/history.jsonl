@@ -127,3 +127,4 @@
 {"date": "2026-12-30", "total_known": 1051, "live": 501, "upcoming": 3, "ended": 547, "evergreen": 341, "new_today": 3, "delisted_today": 9, "archived_total": 522, "offer_count": 501}
 {"date": "2026-12-31", "total_known": 1054, "live": 487, "upcoming": 3, "ended": 564, "evergreen": 343, "new_today": 3, "delisted_today": 27, "archived_total": 549, "offer_count": 487}
 {"date": "2027-01-01", "total_known": 1054, "live": 403, "upcoming": 0, "ended": 651, "evergreen": 343, "new_today": 0, "delisted_today": 76, "archived_total": 625, "offer_count": 403}
+{"date": "2027-01-02", "total_known": 1054, "live": 397, "upcoming": 0, "ended": 657, "evergreen": 343, "new_today": 0, "delisted_today": 6, "archived_total": 631, "offer_count": 397}
